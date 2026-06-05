@@ -1,0 +1,90 @@
+export const events = [
+  {
+    id: 1,
+    title: "Hackathon UIS 2025",
+    description:
+      "Competencia de programación de 48 horas donde equipos multidisciplinarios desarrollan soluciones tecnológicas a desafíos reales de la universidad.",
+    date: "2025-11-15",
+    time: "08:00 AM",
+    location: "Edificio de Ingeniería de Sistemas - UIS",
+    type: "hackathon",
+    image: null,
+    featured: true,
+    registrationLink: "https://forms.google.com/example",
+  },
+  {
+    id: 2,
+    title: "Charla: Inteligencia Artificial en la Industria",
+    description:
+      "Conferencia con expertos de la industria sobre aplicaciones prácticas de IA, machine learning y el futuro del trabajo.",
+    date: "2025-10-20",
+    time: "04:00 PM",
+    location: "Auditorio Principal - UIS",
+    type: "conferencia",
+    image: null,
+    featured: true,
+    registrationLink: null,
+  },
+  {
+    id: 3,
+    title: "Taller de Desarrollo Web con React",
+    description:
+      "Taller práctico intensivo donde aprenderás los fundamentos de React, hooks, y construcción de aplicaciones modernas.",
+    date: "2025-09-10",
+    time: "02:00 PM",
+    location: "Laboratorio de Sistemas - UIS",
+    type: "taller",
+    image: null,
+    featured: true,
+    registrationLink: "https://forms.google.com/example",
+  },
+  {
+    id: 4,
+    title: "Networking: Conoce a tus Profesores",
+    description:
+      "Espacio de integración donde estudiantes y profesores comparten experiencias, proyectos y oportunidades de investigación.",
+    date: "2025-08-25",
+    time: "10:00 AM",
+    location: "Sala de Conferencias - UIS",
+    type: "networking",
+    image: null,
+    featured: false,
+    registrationLink: null,
+  },
+  {
+    id: 5,
+    title: "Competencia de Algoritmos",
+    description:
+      "Competencia interna de resolución de problemas algorítmicos. Prepara tu lógica y compite por premios.",
+    date: "2025-07-15",
+    time: "09:00 AM",
+    location: "Laboratorio de Cómputo - UIS",
+    type: "competencia",
+    image: null,
+    featured: false,
+    registrationLink: "https://forms.google.com/example",
+  },
+  {
+    id: 6,
+    title: "Ciclo de Cine: Tecnología y Sociedad",
+    description:
+      "Proyección y discusión de documentales y películas que exploran el impacto de la tecnología en la sociedad moderna.",
+    date: "2025-06-05",
+    time: "05:00 PM",
+    location: "Auditorio de Sistemas - UIS",
+    type: "cultural",
+    image: null,
+    featured: false,
+    registrationLink: null,
+  },
+]
+
+export const eventTypes = [
+  { value: "all", label: "Todos" },
+  { value: "hackathon", label: "Hackathones" },
+  { value: "conferencia", label: "Conferencias" },
+  { value: "taller", label: "Talleres" },
+  { value: "networking", label: "Networking" },
+  { value: "competencia", label: "Competencias" },
+  { value: "cultural", label: "Culturales" },
+]
